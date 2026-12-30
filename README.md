@@ -15,7 +15,7 @@ I am a Bachelor of Science (Mathematics) with Honours student at Universiti Tekn
 
 ### [Malaysia Income Dashboard](https://github.com/lqmnaliff/malaysia-income-dashboard)
 
-A Power BI dashboard about household income, inflation and poverty in Malaysia, using open data from OpenDOSM. It was made for a competition by a group of 4. I chose the data and made the dashboard.
+A Power BI dashboard about household income, inflation and poverty in Malaysia, using open data from OpenDOSM. It was made for the Malaysia Data Innovation Talent x DOSM Datathon 2025 by a team of 4. I chose the data and made the dashboard.
 
 ## Contact
 
